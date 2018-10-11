@@ -34,9 +34,8 @@
     * Drag and Drop / Scrolling the Feature Diagram View
         * Hold an element and position your cursor at one of the edges of the Feature Diagram View
     * Moving between features
-        * <kbd>←</kbd><kbd>→</kbd> in a top-down layout: you can navigate between adjacent features of the same layer in left-to right layout: the left arrow key moves to the parent and the right arrow key moves to the child in the middle
-        * <kbd>↑</kbd><kbd>↓</kbd> in a top-down layout: the up arrow key moves to the parent and the down arrow key moves to the child in the middle in left-to-right layout: you can navigate between adjacent features of the same layer
-        * 
+        * <kbd>←</kbd><kbd>→</kbd> in a top-down layout: you can navigate between adjacent features of the same layer. \n In left-to right layout: the left arrow key moves to the parent and the right arrow key moves to the child in the middle
+        * <kbd>↑</kbd><kbd>↓</kbd> in a top-down layout: the up arrow key moves to the parent and the down arrow key moves to the child in the middle. \n In left-to-right layout: you can navigate between adjacent features of the same layer
     * Moving between constraints
         * <kbd>↑</kbd><kbd>↓</kbd> If you want to move between the constraints, you can use the up and down arrow keys. The left and right arrow keys will be ignored. You cannot move between the feature model and the constraints using the arrow keys.
 
